@@ -168,6 +168,7 @@
 .featured .work-card h3{font-size:clamp(1.5rem,2.15vw,1.9rem);line-height:1.25}
 .featured .work-body>p:not(.card-meta){font-size:1rem;max-width:72ch}
 .featured .work-body .text-link{margin-top:4px}
+.featured .work-card h3,.papers-page .publication h3{color:var(--blue)}
 @media(max-width:760px){
   .featured .work-card,.featured .work-card.figure-right{grid-template-columns:minmax(0,1fr)}
   .featured .work-visual{height:200px;min-height:0;padding:20px 28px}
