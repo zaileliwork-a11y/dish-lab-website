@@ -161,6 +161,7 @@
 /* Featured papers use a full-width row with the diagram beside the text. */
 .featured .work-grid{grid-template-columns:minmax(0,1fr);gap:28px}
 .featured .work-card{display:grid;grid-template-columns:minmax(240px,.75fr) minmax(0,1.65fr);align-items:stretch}
+.featured .work-card.figure-right{grid-template-columns:minmax(0,1.65fr) minmax(240px,.75fr)}
 .featured .work-visual{height:auto;min-height:260px;padding:28px;display:flex;flex-direction:column;justify-content:center}
 .featured .work-visual svg{height:auto;max-height:220px;margin-top:16px}
 .featured .work-body{min-width:0;padding:32px 40px}
@@ -168,7 +169,7 @@
 .featured .work-body>p:not(.card-meta){font-size:1rem;max-width:72ch}
 .featured .work-body .text-link{margin-top:4px}
 @media(max-width:760px){
-  .featured .work-card{grid-template-columns:minmax(0,1fr)}
+  .featured .work-card,.featured .work-card.figure-right{grid-template-columns:minmax(0,1fr)}
   .featured .work-visual{height:200px;min-height:0;padding:20px 28px}
   .featured .work-visual svg{height:140px;max-height:140px;margin-top:8px}
   .featured .work-body{padding:25px}
